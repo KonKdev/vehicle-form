@@ -1,0 +1,19 @@
+{
+  "files": {
+    "main.css": "/vehicle-form/static/css/main.a13b8092.css",
+    "main.js": "/vehicle-form/static/js/main.c60a76e1.js",
+    "static/js/977.70fc6076.chunk.js": "/vehicle-form/static/js/977.70fc6076.chunk.js",
+    "static/js/455.ea17aa29.chunk.js": "/vehicle-form/static/js/455.ea17aa29.chunk.js",
+    "static/js/453.e0759555.chunk.js": "/vehicle-form/static/js/453.e0759555.chunk.js",
+    "index.html": "/vehicle-form/index.html",
+    "main.a13b8092.css.map": "/vehicle-form/static/css/main.a13b8092.css.map",
+    "main.c60a76e1.js.map": "/vehicle-form/static/js/main.c60a76e1.js.map",
+    "977.70fc6076.chunk.js.map": "/vehicle-form/static/js/977.70fc6076.chunk.js.map",
+    "455.ea17aa29.chunk.js.map": "/vehicle-form/static/js/455.ea17aa29.chunk.js.map",
+    "453.e0759555.chunk.js.map": "/vehicle-form/static/js/453.e0759555.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.a13b8092.css",
+    "static/js/main.c60a76e1.js"
+  ]
+}
